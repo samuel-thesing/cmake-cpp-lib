@@ -1,0 +1,9 @@
+bin/
+cmake-build/
+cmake-build-debug/
+cmake-build-release/
+.idea/
+.cache/
+compile_commands.json
+
+include/mylib/export.h
